@@ -14,3 +14,10 @@ Policies
 Go to Policies and select create policy.
 Switch to Json tab
 Paste the attached policy and click Review policy. 
+Set the policy name to Spt policy and click Create Policy.
+
+Roles
+Click the Roles tab and click on Create Role.
+Select another AWS account and Account ID ************
+Enter External Id:
+Copy the role arn and set the role
